@@ -1,0 +1,25 @@
+{
+  "name": "fsd-mt-2",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000F\u0000s\u0000d\u0000-\u0000M\u0000t\u0000-\u00002\u0000_\u0000P\u0000r\u0000a\u0000c\u0000t\u0000i\u0000c\u0000a\u0000l\u0000-\u0000E\u0000x\u0000a\u0000m\u0000\r\u0000 \u0000",
+  "main": "solution.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ShubhoSarkar104/Fsd-Mt-2_Practical-Exam.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/ShubhoSarkar104/Fsd-Mt-2_Practical-Exam/issues"
+  },
+  "homepage": "https://github.com/ShubhoSarkar104/Fsd-Mt-2_Practical-Exam#readme",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.6"
+  }
+}
